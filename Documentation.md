@@ -5,7 +5,8 @@
   - [Analyse](#analyse)
     - [Qu'est ce qu'est l'architecture microservices ?](#quest-ce-quest-larchitecture-microservices-)
     - [Qu'est ce qu'est MQTT ?](#quest-ce-quest-mqtt-)
-    - [L'architecture de Symbiotique](#larchitecture-de-symbiotique)
+    - [Architecture Symbiotique et flux de données](#architecture-symbiotique-et-flux-de-données)
+      - [Swagger](#swagger)
   - [Conception](#conception)
     - [Outils](#outils)
       - [MQTT](#mqtt)
@@ -15,19 +16,21 @@
         - [TimescaleDB](#timescaledb)
     - [Structure du projet](#structure-du-projet)
   - [Déploiement](#déploiement)
-    - [Environement de développement](#environement-de-développement)
+    - [Environnement de développement](#environnement-de-développement)
       - [Pré-requis](#pré-requis)
       - [Installation](#installation)
         - [Téléchargement du repo](#téléchargement-du-repo)
         - [Installer les dépendances](#installer-les-dépendances)
         - [Mettre en ligne l'infrastructure](#mettre-en-ligne-linfrastructure)
         - [Mettre hors ligne l'infrastructure](#mettre-hors-ligne-linfrastructure)
+    - [Environnement de production](#environnement-de-production)
 
 ## PDF version
 
 [pdf](./pdf/Documentation.pdf)
 
-\pagebreak
+<div style="page-break-after: always;"></div>
+
 ## Analyse
 
 ### Qu'est ce qu'est l'architecture microservices ?
@@ -40,12 +43,21 @@
 
 <img src="https://user-images.githubusercontent.com/47384840/161210095-2a191913-deb4-4132-9954-298c5669d80c.png" alt="drawing" />
 
-\pagebreak
-### L'architecture de Symbiotique
+<div style="page-break-after: always;"></div>
+
+### Architecture Symbiotique et flux de données
 
 ![architecture diagram](https://user-images.githubusercontent.com/47384840/161054095-52b87bbd-ebbd-4bb1-bdd0-afb14957e92e.png)
 
-\pagebreak
+<div style="page-break-after: always;"></div>
+
+#### Swagger
+
+Une documentation swagger des routes api est auto généré pour les modules suivant :
+- devices
+- devices-auth
+- devices-data
+
 ## Conception
 
 ### Outils
@@ -67,6 +79,8 @@ Docker permet la contenerisation des différents microservices permettant une fl
 NestJS est le framework javascript permettant 
 
 <img src="./image/nestjs.png" alt="drawing" width="200"/>
+
+<div style="page-break-after: always;"></div>
 
 #### Postgres
 
@@ -97,9 +111,11 @@ Le projet est structuré en utilisant le mode "Monorepo" de NestJS.
 │   └── gateway
 └── docs
 ```
-\pagebreak
+<div style="page-break-after: always;"></div>
+
 ## Déploiement 
-### Environement de développement
+
+### Environnement de développement
 
 #### Pré-requis
 
@@ -131,4 +147,8 @@ docker-compose up -d
 ```sh
 docker-compose down
 ```
+
+### Environnement de production
+
+Il a été décidé que le projet aurait comme principal objet l'exploration et découverte de l'architecture microservice et de ce fait, il a été conclu qu'il n'y aurait pas de mise en production au vu de la complexité de l'architecture.
 
