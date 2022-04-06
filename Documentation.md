@@ -19,6 +19,40 @@
 
 ## Conception
 
+### Outils
+
+#### MQTT
+
+MQTT est un protocole de communication étant utilisé dans ce projet pour la connexion avec les devices finaux 
+
+<img src="./image/mqtt.jpg" alt="drawing" width="200"/>
+
+#### Docker
+
+Docker permet la contenerisation des différents microservices permettant une flexibilité dans les différentes technologies pour les différents environements
+
+<img src="./image/docker.png" alt="drawing" width="200"/>
+
+#### NestJS
+
+NestJS est le framework javascript permettant 
+ 
+<img src="./image/nestjs.png" alt="drawing" width="200"/>
+
+#### Postgres
+
+Postgres est une base de données d'objet et de relation.
+
+<img src="./image/PostgreSQL.jpg" alt="drawing" width="200"/>
+
+
+##### TimescaleDB
+
+Permet de stocker des données sous forme de time-series. 
+Il s'agit d'une extension de postgres
+
+<img src="./image/timescale.png" alt="drawing" width="200"/>
+
 ### Structure du projet
 
 Le projet est structuré en utilisant le mode "Monorepo" de NestJS.
@@ -36,7 +70,7 @@ Le projet est structuré en utilisant le mode "Monorepo" de NestJS.
 ```
 
 ## Déploiement 
-### Enivronement de développement
+### Environement de développement
 
 #### Pré-requis
 
@@ -45,7 +79,6 @@ Le projet est structuré en utilisant le mode "Monorepo" de NestJS.
 - [NodeJS 16.14.2](https://nodejs.org/en/)
 - [Yarn](https://classic.yarnpkg.com/lang/en/docs/install/)
 - [NestCLI](https://docs.nestjs.com/cli/overview)
-
 
 #### Installation
 
