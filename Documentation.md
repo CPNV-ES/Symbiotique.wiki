@@ -1,5 +1,9 @@
 # Documentation technique
 
+## PDF version
+
+[pdf](./pdf/Documentation.pdf)
+
 ## Analyse
 
 ### Qu'est ce qu'est l'architecture microservices ?
@@ -36,7 +40,7 @@ Docker permet la contenerisation des différents microservices permettant une fl
 #### NestJS
 
 NestJS est le framework javascript permettant 
- 
+
 <img src="./image/nestjs.png" alt="drawing" width="200"/>
 
 #### Postgres
@@ -86,6 +90,7 @@ Le projet est structuré en utilisant le mode "Monorepo" de NestJS.
 ```sh
 git clone git@github.com:CPNV-ES/Symbiotique.git
 ```
+
 ##### Installer les dépendances
 ```sh
 cd Symbiotique
